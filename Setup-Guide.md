@@ -1,4 +1,23 @@
+#Installation
+To install Alcatraz, simply drop the JAR into your `/plugins` folder and restart/reload your server.
+
+#Configuration
+No configuration is required for Alcatraz out of the box. If you'd like to modify the default selection item or other values, the configuration file is located in `/plugins/Alcatraz/config.yml`
+
+If you update the configuration file, be sure to execute the command `/alca reload` to load the new settings into memory
+
 #Prison Setup
+Once Alcatraz has been installed and is running, you can begin to setup your prison(s). To begin, execute the following setup command: `/alca setup [prisonName]` where `[prisonName]` is entirely replaced with your desired prison name.
+
+Assuming all goes well, Alcatraz will then display on screen setup messages instructing you on how to continue setting up the prison. The messages will also inform you of the currently defined selection tool. Below is a brief description of the different points Alcatraz will ask you to select:
+* First Point - One corner of the perimeter of the prison area.
+* Second Point - The opposite point of the perimeter of the prison area
+* Start Point - The prison spawn point where new inmates will be sent upon join and where existing inmates can teleport back to
+* Return Point - Where players will be sent once they quit playing within a prison
+
+**Note**: The first and second points should be an area selection, meaning selecting the highest corner point and lowest corner point to define a cube of area. This area is used to check if prisoner's have escaped prison and will render your prison unplayable if you just selected two points on a flat plane.
+
+Once all of the necessary selection points have been made, you should receive a message from Alcatraz notifying you of the successful prison setup. You're now ready to begin setting up cells!
 
 #Cell Setup
 Alcatraz prisons have cells that are assigned an inmate when they join. The number of players a prison can handle is the number of available cells. If there are no more available cells in your prison, no more players will be able to join the prison. There's no limit to the number of cells that a prison can handle. Cells aren't bound by coordinates or anything special, they're simply a component that allows order within the prison. Additionally, cells have signs which automatically update with the inmate assigned to them and will otherwise display "vacant". Cells can also have an unlimited number of signs assigned to them.
@@ -9,12 +28,6 @@ After you've setup your prison, you can then begin to add cells. You'll need to 
 To add a cell to your prison, execute the following command - `/alca add [prisonName] cell [cellNumber]`, replacing [prisonName] with the name of your prison and [cellNumber] with the unique number of the cell
 
 If the cell has been setup successfully, you'll receive a confirmation message.
-
-##Enable / Disable A Cell
-Coming Soon!
-
-##Remove A Cell
-Coming Soon!
 
 #Sign Setup
 ## Cell Signs
@@ -48,3 +61,14 @@ To add an inmate sign, setup a blank sign as follows:
 * [Alcatraz] - leave as is
 * **prisonName** - replace with the name of your prison
 * [action] - replace entire line with either `raid` or `loot`
+
+##Chests
+There are three types of chests within Alcatraz that enhance the game play experience:
+* Food Chest - Automatically regenerated chests with food for inmates to ensure they don't starve
+* Random Chest - Automatically regenerated chests that are filled with random items which can be used for combat or crafting
+* Reward Chest - Automatically regenerated chests that are filled with highly sought after items, such as shanks, lock picks and poisons.
+
+To add one of these chests to your prison, execute the command `/alca add [prisonName] chest [food/random/reward]`, replacing `[prisonName]` with the name of your prison and `[food/random/chest]` with one of the available options. Once you've executed the command, Alcatraz will prompt you to select the chest with the selection tool. Once you've left clicked on the chest, you'll receive a confirmation message from Alcatraz confirming your selection.
+
+##Play
+Once you've setup your prison, cells, signs and chests - it's now time to begin playing in your prison! Players can execute the command `/alc play` to receive a list of available prisons to play and `/alc play [prisonName]`, replacing `[prisonName]` with the desired prison to play.
