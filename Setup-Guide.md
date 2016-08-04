@@ -25,7 +25,7 @@ Alcatraz prisons have cells that are assigned an inmate when they join. The numb
 ##Add A Cell
 After you've setup your prison, you can then begin to add cells. You'll need to add cells before you can begin adding cell signs.
 
-To add a cell to your prison, execute the following command - `/alca add [prisonName] cell [cellNumber]`, replacing [prisonName] with the name of your prison and [cellNumber] with the unique number of the cell
+To add a cell to your prison, execute the following command - `/alca add [prisonName] cell [cellNumber]`, replacing `[prisonName]` with the name of your prison and `[cellNumber]` with the unique number of the cell
 
 If the cell has been setup successfully, you'll receive a confirmation message.
 
