@@ -36,3 +36,15 @@ To add an inmate sign, simply add one of the following placeholders (including t
 * **{alcCostMin}** - Cost for additional minutes to prolong execution
 * **{alcCostStrike}** - Cost for 1 strike removal
 * **{alcOnline}** - Number of inmates online in the inmate's prison
+
+##Action Signs
+Action signs are specialized signs placed throughout prisons which enable inmates to perform specialized actions. These signs are typically well hidden or hard to reach due to their powerful nature.
+
+Loot Signs, when clicked, which attempt to randomly select another inmate to loot. If successful, the inventory of the looted inmate will appear on screen for the looter to access. If the loot fails, the looter can receive strikes automatically from the AI warden.
+
+Raid Signs, when clicked, will teleport all inmates back to the prison spawn and search through all inventories for contraband. If items such as shanks or lock picks are found, they will be removed and strikes will be given to the owner.
+
+To add an inmate sign, setup a blank sign as follows:
+* [Alcatraz] - leave as is
+* **prisonName** - replace with the name of your prison
+* [action] - replace entire line with either `raid` or `loot`
