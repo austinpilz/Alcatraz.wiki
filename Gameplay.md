@@ -53,8 +53,6 @@ Coming in v1.6!
 ##Execution
 Unique to Alcatraz, an objective of the clock ticking down to execution encourages players to make the most of their time in prison, prolonging execution for as long as possible. When players first begin their game, they're given a configured amount of minutes remaining before execution. As the minutes pass while the player is online, minutes are deducted from the inmate's "time left" timer. In efforts to encourage interaction between inmates and jobs, inmates have the ability to purchase additional minutes to prolong their execution. As their timer gets closer to 0, the more expensive remaining minutes become. When the timer reached 5 minutes, inmates are reminded to do something else face execution.Players can also be executed for accumulating too many strikes in game. When either their time left timer hits 0 or their strikes counter hits 3, players are "executed" and ejected from their game in Alcatraz. Players are then free to play Minecraft normally or can join another game of Alcatraz, but must start completely over.
 
-chest refresh, crafting, auto timers detecting execution, meal time, lock picking
-
 #Displays
 ##Scoreboard
 Upon beginning a game in Alcatraz or logging back in to resume one, all inmates are displayed a scoreboard with their inmate statistics on the right hand side of their screen. Their rank, time in, time left until execution, kills, strikes and money are all displayed on their screen at all times. The scoreboards are automatically updated.
@@ -69,13 +67,9 @@ To remove a cell sign, simply break the sign and Alcatraz will remove it from th
 ##Leader Board
 Coming in v1.6!
 
-#Activities
-Mining, crafting,
-
 #Special Functions
 ## Lock Picking
 An inmate favorite function of Alcatraz is lock picking. To ensure maximum security, it's recommended that you use iron doors within your prisons. If an inmate clicks on an iron door, Alcatraz will see if the inmate has a valid lock pick (a prismarine shard, which can be crafted from prison items) in their inventory. If a lock pick is present, the inmate will attempt to pick the lock with a random chance of success. If the lock pick is successful, the pick will be removed from the inmates inventory and the door will silently open for 3 seconds before closing again.
-
 
 ## Action Signs
 Action signs are clickable signs placed throughout prisons which enable inmates to perform specialized actions. These signs are typically well hidden or hard to reach due to their powerful nature.
@@ -83,6 +77,27 @@ Action signs are clickable signs placed throughout prisons which enable inmates 
 Loot Signs, when clicked, which attempt to randomly select another inmate to loot. If successful, the inventory of the looted inmate will appear on screen for the looter to access. If the loot fails, the looter can receive strikes automatically from the AI warden.
 
 Raid Signs, when clicked, will teleport all inmates back to the prison spawn and search through all inventories for contraband. If items such as shanks or lock picks are found, they will be removed and strikes will be given to the owner.
+
+## Regenerative Mining
+Mining is a popular activity within Alcatraz, allowing inmates to mine from a list of approved materials. After the configured numbers of blocks have been broken within the prison, Alcatraz will automatically begin to regenerate the broken blocks a few ticks apart. This ensures that there's never any manual regeneration required.
+
+In a coming update, inmates will be able to sell these items through the built in Alcatraz shop GUI. In the mean time, it's recommended that you setup buy/sell signs using your economy or other plugin which allows inmates to sell mined goods for money. This money will be deposited into their economy account, which is then automatically routed into their prison funds.
+
+Blocks than can be broken by inmates within Alcatraz include:
+>Dirt  
+>Cobblestone  
+>Leaves  
+>Stone  
+>Diamond Ore  
+>Gold Ore  
+>Emerland Ore  
+>Coal Ore  
+>Lapis Ore  
+>Redstone Ore  
+>Obsidian  
+>Iron Ore  
+
+In the event of a reload, Alcatraz will immediately regenerate all of the broken blocks at once. If your server crashes, Alcatraz will make every attempt to regenerate the broken blocks, but there is no guarantee that it will be permitted or able to do so.
 
 ## Overriding Inmate Statistics
 An inmate's statistics (kills, money, time in, time left, strikes) are all able to be overridden by any user that has the Alcatraz admin permission. 
