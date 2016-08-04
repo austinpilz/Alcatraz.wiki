@@ -8,6 +8,6 @@ Alcatraz is a unique prison role playing plugin which provides an exciting and a
 
 ##Plugin Information
 * [Commands] (https://github.com/austinpilz/Alcatraz/wiki/Commands)
-* Permissions
-* Dependencies / Plugin Integration
-* Language API
+* [Permissions] (https://github.com/austinpilz/Alcatraz/wiki/Permissions)
+* [Dependencies / Plugin Integration] (https://github.com/austinpilz/Alcatraz/wiki/Dependencies)
+* [Language API] (https://github.com/austinpilz/Alcatraz/wiki/Multi-Language)
