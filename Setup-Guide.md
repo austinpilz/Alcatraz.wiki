@@ -68,7 +68,7 @@ There are three types of chests within Alcatraz that enhance the game play exper
 * Random Chest - Automatically regenerated chests that are filled with random items which can be used for combat or crafting
 * Reward Chest - Automatically regenerated chests that are filled with highly sought after items, such as shanks, lock picks and poisons.
 
-To add one of these chests to your prison, execute the command `/alca add [prisonName] chest [food/random/reward]`, replacing `[prisonName]` with the name of your prison and `[food/random/chest]` with one of the available options. Once you've executed the command, Alcatraz will prompt you to select the chest with the selection tool. Once you've left clicked on the chest, you'll receive a confirmation message from Alcatraz confirming your selection.
+To add one of these chests to your prison, execute the command `/alca add [prisonName] chest [food/random/reward]`, replacing `[prisonName]` with the name of your prison and `[food/random/reward]` with one of the available options. Once you've executed the command, Alcatraz will prompt you to select the chest with the selection tool. Once you've left clicked on the chest, you'll receive a confirmation message from Alcatraz confirming your selection.
 
 ##Play
 Once you've setup your prison, cells, signs and chests - it's now time to begin playing in your prison! Players can execute the command `/alc play` to receive a list of available prisons to play and `/alc play [prisonName]`, replacing `[prisonName]` with the desired prison to play.
