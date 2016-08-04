@@ -73,4 +73,4 @@ To add one of these chests to your prison, execute the command `/alca add [priso
 ##Play
 Once you've setup your prison, cells, signs and chests - it's now time to begin playing in your prison! Players can execute the command `/alc play` to receive a list of available prisons to play and `/alc play [prisonName]`, replacing `[prisonName]` with the desired prison to play.
 
-To leave Alcatraz, execute the command '/alc quit'
+To leave Alcatraz, execute the command `/alc quit`
