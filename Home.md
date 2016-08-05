@@ -6,6 +6,7 @@ Alcatraz is a unique prison role playing plugin which provides an exciting and a
 * [Cell Setup Guide] (https://github.com/austinpilz/Alcatraz/wiki/Setup-Guide#cell-setup)
 * [Sign Setup Guide] (https://github.com/austinpilz/Alcatraz/wiki/Setup-Guide#sign-setup)
 * [Chest Setup Guide] (https://github.com/austinpilz/Alcatraz/wiki/Setup-Guide#chests)
+* [Join Sign Setup Guide] (https://github.com/austinpilz/Alcatraz/wiki/Setup-Guide#join-signs)
 
 ##Gameplay Information
 * [Crafting Recipes] (https://github.com/austinpilz/Alcatraz/wiki/Crafting-Recipes)
