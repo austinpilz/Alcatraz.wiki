@@ -78,6 +78,11 @@ Loot Signs, when clicked, which attempt to randomly select another inmate to loo
 
 Raid Signs, when clicked, will teleport all inmates back to the prison spawn and search through all inventories for contraband. If items such as shanks or lock picks are found, they will be removed and strikes will be given to the owner.
 
+##Join Signs
+Join signs allow players to see how many prison inmates are online vs offline and to join the prison by simply clicking the sign! There is no limit to the number of join signs you can add to your prison.
+
+The [Join Sign Setup Guide] (https://github.com/austinpilz/Alcatraz/wiki/Setup-Guide#join-signs) will instruct you on how to add join signs to your prisons.
+
 ## Regenerative Mining
 Mining is a popular activity within Alcatraz, allowing inmates to mine from a list of approved materials. After the configured numbers of blocks have been broken within the prison, Alcatraz will automatically begin to regenerate the broken blocks a few ticks apart. This ensures that there's never any manual regeneration required.
 
