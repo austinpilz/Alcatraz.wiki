@@ -48,7 +48,7 @@ Inmates are given a configured amount of starting money (typically $500) when be
 If players have an economy balance (Alcatraz uses Vault) prior to joining a game, their entire balance will be deposited into their prison account to be used for spending. Likewise, if players have a prison balance greater than the configured starting value, that amount will be returned and deposited into the player's economy account upon leaving the game. This means that players can perform jobs within Alcatraz in order to raise funds that can be used outside of Alcatraz.
 
 ###Rank
-Coming in v1.6!
+Coming soon!
 
 ##Execution
 Unique to Alcatraz, an objective of the clock ticking down to execution encourages players to make the most of their time in prison, prolonging execution for as long as possible. When players first begin their game, they're given a configured amount of minutes remaining before execution. As the minutes pass while the player is online, minutes are deducted from the inmate's "time left" timer. In efforts to encourage interaction between inmates and jobs, inmates have the ability to purchase additional minutes to prolong their execution. As their timer gets closer to 0, the more expensive remaining minutes become. When the timer reached 5 minutes, inmates are reminded to do something else face execution.Players can also be executed for accumulating too many strikes in game. When either their time left timer hits 0 or their strikes counter hits 3, players are "executed" and ejected from their game in Alcatraz. Players are then free to play Minecraft normally or can join another game of Alcatraz, but must start completely over.
@@ -65,7 +65,7 @@ Multiple cell signs can be associated with a cell. It's recommended that there i
 To remove a cell sign, simply break the sign and Alcatraz will remove it from the prison.
 
 ##Leader Board
-Coming in v1.6!
+Coming soon!
 
 #Special Functions
 ## Lock Picking
