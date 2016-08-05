@@ -2,6 +2,7 @@
 ## General Commands
 * `/alca` - Display Alcatraz plugin version
 * `/alca reload` - Reload Alcatraz settings from config.ml
+* `/alca update` - Check Alcatraz update status
 * `/alca setup [prisonName]` - Begin setup process for supplied prison name
 * `/alca delete [prisonName]` - Delete supplied prison
 * `/alca prisons` - List all prisons
