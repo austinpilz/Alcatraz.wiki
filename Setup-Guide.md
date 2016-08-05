@@ -62,6 +62,14 @@ To add an inmate sign, setup a blank sign as follows:
 * **prisonName** - replace with the name of your prison
 * [action] - replace entire line with either `raid` or `loot`
 
+##Join Signs
+Join signs display the number of prisoners online / offline and allow players to join the prison upon clicking the sign.
+
+To add a join sign, setup a blank sign as follows:
+* [Alcatraz] - leave as is
+* **prisonName** - replace with the name of your prison
+* join
+
 ##Chests
 There are three types of chests within Alcatraz that enhance the game play experience:
 * Food Chest - Automatically regenerated chests with food for inmates to ensure they don't starve
