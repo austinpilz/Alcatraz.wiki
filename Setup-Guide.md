@@ -9,11 +9,13 @@ If you update the configuration file, be sure to execute the command `/alca relo
 #Prison Setup
 Once Alcatraz has been installed and is running, you can begin to setup your prison(s). To begin, execute the following setup command: `/alca setup [prisonName]` where `[prisonName]` is entirely replaced with your desired prison name.
 
-Assuming all goes well, Alcatraz will then display on screen setup messages instructing you on how to continue setting up the prison. The messages will also inform you of the currently defined selection tool. Below is a brief description of the different points Alcatraz will ask you to select:
+Assuming all goes well, Alcatraz will then display on screen setup messages instructing you on how to continue setting up the prison.Below is a brief description of the different points Alcatraz will ask you to select:
 * First Point - One corner of the perimeter of the prison area.
 * Second Point - The opposite point of the perimeter of the prison area
 * Start Point - The prison spawn point where new inmates will be sent upon join and where existing inmates can teleport back to
 * Return Point - Where players will be sent once they quit playing within a prison
+
+To set each point, move to the desired location and execute the command `/alca here`
 
 **Note**: The first and second points should be an area selection, meaning selecting the highest corner point and lowest corner point to define a cube of area. This area is used to check if prisoner's have escaped prison and will render your prison unplayable if you just selected two points on a flat plane.
 
