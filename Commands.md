@@ -11,6 +11,7 @@
 * `/alca add [prisonName] chest [food/random/reward]` - Enters sign setup selection for supplied prison
 * `/alca add [prisonName] cell [cellNumber]` - Adds cell number to supplied prison
 * `/alca add [prisonName] sign cell [cellNumber]` - Enters sign setup selection for supplied cell number in supplied prison
+* `/alca force [playerName] [prisonName]` - Force player to serve time within supplied prison, like the classic jail command
 
 ##Override Commands
 * `/alca set [playerName] [kills/timein/timeleft/strikes/money] [value]` - Updates supplied statistic for supplied player
