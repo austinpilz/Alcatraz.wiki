@@ -1,4 +1,4 @@
-#Admin Commands
+# Admin Commands
 ## General Commands
 * `/alca` - Display Alcatraz plugin version
 * `/alca reload` - Reload Alcatraz settings from config.ml
@@ -13,11 +13,11 @@
 * `/alca add [prisonName] sign cell [cellNumber]` - Enters sign setup selection for supplied cell number in supplied prison
 * `/alca force [playerName] [prisonName]` - Force player to serve time within supplied prison, like the classic jail command
 
-##Override Commands
+## Override Commands
 * `/alca set [playerName] [kills/timein/timeleft/strikes/money] [value]` - Updates supplied statistic for supplied player
 * `/alca kick [prisonName] [playerName]` - Kicks player from supplied prison
 
-#User Commands
+# User Commands
 ## General
 * `/alc` - Alcatraz information
 * `/alc play` - View available Alcatraz prisons to play
