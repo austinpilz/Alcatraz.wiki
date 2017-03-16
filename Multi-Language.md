@@ -2,7 +2,7 @@ As of v1.4, Alcatraz integrates with the plugin [LanguageAPI] (http://dev.bukkit
 
 **Note**: If you want to use translations, you will need to download and install the LanguageAPI plugin on your server. LanguageAPI does not translate the languages for you, it allows YOU to translate the language on your own.
 
-##How does it work?
+## How does it work?
 In `/Plugins/Alcatraz/Languages` will be the language file for all Alcatraz messages. The file will continue to add more of the Alcatraz messages as they are used in game. You can download a copy of the complete english language file below. Once you've translated the file to your liking, you'll want to save it to the folder with the correct language code (i.e. English is "eng"). Once the translation file has been saved and the player's locale set in Essentials, Alcatraz will begin using the translated file.
 
 For detailed instructions on translation, please see the [LanguageAPI] (http://dev.bukkit.org/bukkit-plugins/languageapi/) plugin page
