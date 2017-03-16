@@ -1,12 +1,12 @@
-#Installation
+# Installation
 To install Alcatraz, simply drop the JAR into your `/plugins` folder and restart/reload your server.
 
-#Configuration
+# Configuration
 No configuration is required for Alcatraz out of the box. If you'd like to modify the default selection item or other values, the configuration file is located in `/plugins/Alcatraz/config.yml`
 
 If you update the configuration file, be sure to execute the command `/alca reload` to load the new settings into memory
 
-#Prison Setup
+# Prison Setup
 Once Alcatraz has been installed and is running, you can begin to setup your prison(s). To begin, execute the following setup command: `/alca setup [prisonName]` where `[prisonName]` is entirely replaced with your desired prison name.
 
 Assuming all goes well, Alcatraz will then display on screen setup messages instructing you on how to continue setting up the prison.Below is a brief description of the different points Alcatraz will ask you to select:
@@ -21,17 +21,17 @@ To set each point, move to the desired location and execute the command `/alca h
 
 Once all of the necessary selection points have been made, you should receive a message from Alcatraz notifying you of the successful prison setup. You're now ready to begin setting up cells!
 
-#Cell Setup
+# Cell Setup
 Alcatraz prisons have cells that are assigned an inmate when they join. The number of players a prison can handle is the number of available cells. If there are no more available cells in your prison, no more players will be able to join the prison. There's no limit to the number of cells that a prison can handle. Cells aren't bound by coordinates or anything special, they're simply a component that allows order within the prison. Additionally, cells have signs which automatically update with the inmate assigned to them and will otherwise display "vacant". Cells can also have an unlimited number of signs assigned to them.
 
-##Add A Cell
+## Add A Cell
 After you've setup your prison, you can then begin to add cells. You'll need to add cells before you can begin adding cell signs.
 
 To add a cell to your prison, execute the following command - `/alca add [prisonName] cell [cellNumber]`, replacing `[prisonName]` with the name of your prison and `[cellNumber]` with the unique number of the cell
 
 If the cell has been setup successfully, you'll receive a confirmation message.
 
-#Sign Setup
+# Sign Setup
 ## Cell Signs
 Cell signs allow you to add an unlimited number of automatically updating signs to a cell. These signs will display the prison name and the current inmate assigned to that cell, if any. It's recommended that you add a cell sign on the inside and outside of every cell, as well as having a big wall in a main area of the prison for players to see who is assigned to what cell.
 
@@ -52,7 +52,7 @@ To add an inmate sign, simply add one of the following placeholders (including t
 * **{alcCostStrike}** - Cost for 1 strike removal
 * **{alcOnline}** - Number of inmates online in the inmate's prison
 
-##Action Signs
+## Action Signs
 Action signs are specialized signs placed throughout prisons which enable inmates to perform specialized actions. These signs are typically well hidden or hard to reach due to their powerful nature.
 
 Loot Signs, when clicked, which attempt to randomly select another inmate to loot. If successful, the inventory of the looted inmate will appear on screen for the looter to access. If the loot fails, the looter can receive strikes automatically from the AI warden.
@@ -64,7 +64,7 @@ To add an inmate sign, setup a blank sign as follows:
 * **prisonName** - replace with the name of your prison
 * [action] - replace entire line with either `raid` or `loot`
 
-##Join Signs
+## Join Signs
 Join signs display the number of prisoners online / offline and allow players to join the prison upon clicking the sign.
 
 To add a join sign, setup a blank sign as follows:
@@ -72,7 +72,7 @@ To add a join sign, setup a blank sign as follows:
 * **prisonName** - replace with the name of your prison
 * join
 
-##Chests
+## Chests
 There are three types of chests within Alcatraz that enhance the game play experience:
 * Food Chest - Automatically regenerated chests with food for inmates to ensure they don't starve
 * Random Chest - Automatically regenerated chests that are filled with random items which can be used for combat or crafting
@@ -80,7 +80,7 @@ There are three types of chests within Alcatraz that enhance the game play exper
 
 To add one of these chests to your prison, execute the command `/alca add [prisonName] chest [food/random/reward]`, replacing `[prisonName]` with the name of your prison and `[food/random/reward]` with one of the available options. Once you've executed the command, Alcatraz will prompt you to select the chest with the selection tool. Once you've left clicked on the chest, you'll receive a confirmation message from Alcatraz confirming your selection.
 
-##Play
+## Play
 Once you've setup your prison, cells, signs and chests - it's now time to begin playing in your prison! Players can execute the command `/alc play` to receive a list of available prisons to play and `/alc play [prisonName]`, replacing `[prisonName]` with the desired prison to play.
 
 To leave Alcatraz, execute the command `/alc quit`
