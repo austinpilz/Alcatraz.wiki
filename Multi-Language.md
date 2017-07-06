@@ -1,4 +1,4 @@
-As of v1.4, Alcatraz integrates with the plugin [LanguageAPI] (http://dev.bukkit.org/bukkit-plugins/languageapi/) to provide server owners the ability to translate Alcatraz messages to their preferred language. The LanguageAPI plugin will detect the language set for each player according to their Essentials language preference, meaning that Alcatraz can be translated into multiple different languages on the same server.
+As of v1.4, Alcatraz integrates with the plugin [LanguageAPI](http://dev.bukkit.org/bukkit-plugins/languageapi/) to provide server owners the ability to translate Alcatraz messages to their preferred language. The LanguageAPI plugin will detect the language set for each player according to their Essentials language preference, meaning that Alcatraz can be translated into multiple different languages on the same server.
 
 **Note**: If you want to use translations, you will need to download and install the LanguageAPI plugin on your server. LanguageAPI does not translate the languages for you, it allows YOU to translate the language on your own.
 
